@@ -94,7 +94,7 @@ export default function Hero({ onShopNow }) {
           }}
         >
           <img
-            src="/images/apple-iphone-17-pro-max.jpg"
+            src="images/apple-iphone-17-pro-max.jpg"
             alt="iPhone 17 Pro Max Titanium front and back"
             style={{
               width: '100%',

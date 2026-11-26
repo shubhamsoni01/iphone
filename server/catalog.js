@@ -12,8 +12,8 @@ export const CATALOG = [
     description:
       'Engineered with aerospace-grade titanium, the A19 Pro chip, and an advanced 48MP triple-camera system with 5x optical zoom and ProRes video.',
     images: [
-      '/images/apple-iphone-17-pro-max.jpg',
-      '/images/apple-iphone-17-pro.jpg',
+      'images/apple-iphone-17-pro-max.jpg',
+      'images/apple-iphone-17-pro.jpg',
     ],
     colors: [
       { name: 'Natural Titanium', hex: '#bab5ad' },
@@ -48,8 +48,8 @@ export const CATALOG = [
     description:
       'Designed for creators and professionals who want flagship A19 Pro speed, 120Hz ProMotion, and studio-grade photography in a 6.3-inch titanium frame.',
     images: [
-      '/images/apple-iphone-17-pro.jpg',
-      '/images/apple-iphone-17-pro-max.jpg',
+      'images/apple-iphone-17-pro.jpg',
+      'images/apple-iphone-17-pro-max.jpg',
     ],
     colors: [
       { name: 'Black Titanium', hex: '#232325' },
@@ -84,8 +84,8 @@ export const CATALOG = [
     description:
       'Featuring a bright 6.3-inch OLED display, A19 efficiency, and a 48MP dual-camera system built for effortless everyday photography and all-day battery life.',
     images: [
-      '/images/apple-iphone-17.jpg',
-      '/images/apple-iphone-16.jpg',
+      'images/apple-iphone-17.jpg',
+      'images/apple-iphone-16.jpg',
     ],
     colors: [
       { name: 'Midnight Black', hex: '#1d1d1f' },
@@ -120,8 +120,8 @@ export const CATALOG = [
     description:
       'A powerhouse flagship with Camera Control, studio-quality four-microphone array, and 4K 120fps Dolby Vision video capture.',
     images: [
-      '/images/apple-iphone-16-pro-max.jpg',
-      '/images/apple-iphone-17-pro-max.jpg',
+      'images/apple-iphone-16-pro-max.jpg',
+      'images/apple-iphone-17-pro-max.jpg',
     ],
     colors: [
       { name: 'Desert Titanium', hex: '#c5a689' },
@@ -155,8 +155,8 @@ export const CATALOG = [
     description:
       'Pro-class photography and gaming performance with a 6.3-inch Super Retina XDR display and dedicated Camera Control.',
     images: [
-      '/images/apple-iphone-16-pro-max.jpg',
-      '/images/apple-iphone-17-pro.jpg',
+      'images/apple-iphone-16-pro-max.jpg',
+      'images/apple-iphone-17-pro.jpg',
     ],
     colors: [
       { name: 'Black Titanium', hex: '#232325' },
@@ -190,8 +190,8 @@ export const CATALOG = [
     description:
       'Built for Apple Intelligence with the A18 chip, vertical dual-camera layout for spatial capture, and vibrant color-infused back glass.',
     images: [
-      '/images/apple-iphone-16.jpg',
-      '/images/apple-iphone-17.jpg',
+      'images/apple-iphone-16.jpg',
+      'images/apple-iphone-17.jpg',
     ],
     colors: [
       { name: 'Black', hex: '#1d1d1f' },
